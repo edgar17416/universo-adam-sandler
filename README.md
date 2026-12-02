@@ -116,3 +116,4 @@ MINIJUEGOS
 - Escenarios nuevos del admin usan ClickMinigame u otro tipo a elección.
 
 
+
