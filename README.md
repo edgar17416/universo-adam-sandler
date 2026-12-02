@@ -4,9 +4,8 @@
 
 ENLACES
 -------
-Repositorio en GitHub : https://github.com/TU-USUARIO/universo-adam-sandler
-Proyecto desplegado   : https://TU-USUARIO.github.io/universo-adam-sandler/
-(Reemplazar TU-USUARIO por el usuario real de GitHub antes de entregar.)
+Repositorio en GitHub : https://github.com/Edgar1741/universo-adam-sandler
+Proyecto desplegado   : https://edgar1741.github.io/universo-adam-sandler/
 
 CÓMO CORRERLO
 -------------
@@ -115,4 +114,5 @@ MINIJUEGOS
 - Estadio del Aguador     (RunMinigame):   esquiva ladrillos, toma balones.
 - Mundo de Nicky          (WhackMinigame): toca 😈 y evita 😇.
 - Escenarios nuevos del admin usan ClickMinigame u otro tipo a elección.
+
 
