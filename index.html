@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Universo Adam Sandler</title>
+<link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head><body>
+<canvas id="bg"></canvas>
+<div id="app"></div><div id="toast"></div><div id="modal"><div class="m" id="mb"></div></div>
+
+<!-- MODELO (10 clases) -->
+<script src="js/model/IPayable.js"></script>
+<script src="js/model/User.js"></script>
+<script src="js/model/Player.js"></script>
+<script src="js/model/AdminUser.js"></script>
+<script src="js/model/Character.js"></script>
+<script src="js/model/Scenario.js"></script>
+<script src="js/model/CardPayment.js"></script>
+<script src="js/model/PayPalPayment.js"></script>
+<script src="js/model/CoinPayment.js"></script>
+<script src="js/model/GameRepository.js"></script>
+<!-- VISTA: interfaz Observer y minijuegos -->
+<script src="js/view/IObserver.js"></script>
+<script src="js/view/minigames/Minigame.js"></script>
+<script src="js/view/minigames/ClickMinigame.js"></script>
+<script src="js/view/minigames/GolfMinigame.js"></script>
+<script src="js/view/minigames/QuizMinigame.js"></script>
+<script src="js/view/minigames/RunMinigame.js"></script>
+<script src="js/view/minigames/WhackMinigame.js"></script>
+<!-- VISTA -->
+<script src="js/view/Html.js"></script>
+<script src="js/view/SpriteRenderer.js"></script>
+<script src="js/view/ToastView.js"></script>
+<script src="js/view/WebGLBackground.js"></script>
+<script src="js/view/LoginView.js"></script>
+<script src="js/view/PlayView.js"></script>
+<script src="js/view/CharactersView.js"></script>
+<script src="js/view/PaymentView.js"></script>
+<script src="js/view/AdminView.js"></script>
+<script src="js/view/AppView.js"></script>
+<!-- CONTROLADOR -->
+<script src="js/controller/AuthController.js"></script>
+<script src="js/controller/GameController.js"></script>
+<script src="js/controller/StoreController.js"></script>
+<script src="js/controller/AdminController.js"></script>
+<script src="js/controller/AppController.js"></script>
+<!-- Arranque -->
+<script src="js/main.js"></script>
+</body></html>
